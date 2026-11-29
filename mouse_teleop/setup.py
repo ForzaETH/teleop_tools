@@ -30,7 +30,6 @@ setup(
     keywords=['ROS'],
     classifiers=[
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: BSD',
         'Programming Language :: Python',
         'Topic :: Software Development',
     ],
@@ -39,7 +38,6 @@ setup(
         key_teleop provides command-line interface to send Twist commands \
         to drive a robot around.""",
     license='BSD',
-    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'mouse_teleop = mouse_teleop.mouse_teleop:main',

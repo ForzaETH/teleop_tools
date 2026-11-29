@@ -29,7 +29,6 @@ setup(
     keywords=['ROS'],
     classifiers=[
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: BSD',
         'Programming Language :: Python',
         'Topic :: Software Development',
     ],
@@ -38,7 +37,6 @@ setup(
         joy_teleop interfaces a joystick to control/actions sent to a robot. \
         Its flexibility allows to map any joystick button to any message/service/action.""",
     license='BSD',
-    tests_require=['pytest'],
     entry_points={
         'console_scripts': [
             'joy_teleop = joy_teleop.joy_teleop:main',
